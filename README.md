@@ -46,8 +46,7 @@ The application follows the **MVC (Model–View–Controller)** architecture to 
 | **Firebase** | Real-time database, hosting, authentication, and notifications. |
 | **Visual Studio Code** | Lightweight and efficient code editor. |
 | **GitHub** | Code hosting and version control platform. |
-| **StarUML** | UML modeling tool for system design. |
-| **Overleaf** | LaTeX editor used to write the project report. |
+
 
 ---
 
@@ -58,25 +57,25 @@ Examples of main client-side screens:
 
 #### Sign Up & Login
 <p align="center">
-  <img src="./images/subscribe.png" alt="Subscribe" width="250" height="520"/>
-  <img src="./images/login.png" alt="Login" width="250" height="520"/>
+  <img src="./images/subscribe.png" alt="Subscribe" width="250" height="500"/>
+  <img src="./images/login.png" alt="Login" width="250" height="500"/>
 </p>
 
 #### Home & Hotel Details
 <p align="center">
-  <img src="./images/home.png" alt="Home" width="250" height="520"/>
-  <img src="./images/hotelDetails.png" alt="Hotel Details" width="250" height="520"/>
+  <img src="./images/home.png" alt="Home" width="250" height="500"/>
+  <img src="./images/hotelDetails.png" alt="Hotel Details" width="250" height="500"/>
 </p>
 
 #### Booking & Reservations
 <p align="center">
-  <img src="./images/booking.png" alt="Booking" width="250" height="520"/>
-  <img src="./images/Reservations.png" alt="Reservations" width="250" height="520"/>
+  <img src="./images/booking.png" alt="Booking" width="250" height="500"/>
+  <img src="./images/Reservations.png" alt="Reservations" width="250" height="500"/>
 </p>
 
 #### Reviews
 <p align="center">
-  <img src="./images/reviews.png" alt="Reviews" width="250" height="520"/>
+  <img src="./images/reviews.png" alt="Reviews" width="250" height="500"/>
 </p>
 
 ---
@@ -86,14 +85,14 @@ Examples of hotel and system management screens for the administrator:
 
 #### Admin Home & Add Hotel
 <p align="center">
-  <img src="./images/home-admin.png" alt="Admin Home" width="250" height="520"/>
-  <img src="./images/addHotel.png" alt="Add Hotel" width="250" height="520"/>
+  <img src="./images/home-admin.png" alt="Admin Home" width="250" height="500"/>
+  <img src="./images/addHotel.png" alt="Add Hotel" width="250" height="500"/>
 </p>
 
 #### Add Point of Interest & Manage Reservations
 <p align="center">
-  <img src="./images/addPOI-admin.png" alt="Add POI" width="250" height="520"/>
-  <img src="./images/Reservation-Admin.png" alt="Reservation Admin" width="250" height="520"/>
+  <img src="./images/addPOI-admin.png" alt="Add POI" width="250" height="500"/>
+  <img src="./images/Reservation-Admin.png" alt="Reservation Admin" width="250" height="500"/>
 </p>
 
 ---
